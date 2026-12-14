@@ -1,3 +1,6 @@
+### v0.4.1 - 2026-12-14
+- Relax lodash version semver ([#30](../../issues/34))
+
 ### v0.4.0 - 2022-03-16
 - Add `renameCollection` function
 
